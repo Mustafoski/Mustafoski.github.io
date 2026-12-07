@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Chunky Monkeyr"
+title: "Chunky Monkey"
 comments: true
 share: true
 modified:
