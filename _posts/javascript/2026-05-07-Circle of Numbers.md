@@ -48,12 +48,15 @@ console.log(circleOfNumbers((10,2)); 7
 
 
 
-OverviewcircleOfNumbers(n, firstNumber) finds the number radially opposite to firstNumber on a circle of n equally spaced integers (0 through n - 1). 
-It builds an array of 0 to n - 1, computes halfWay = n / 2, and shifts firstNumber forward or backward by halfWay to land on the opposite point.
-Step-by-Step BreakdownInitialize Array and Halfway OffsetCreates an empty array numArray to store the circle values.
-Computes halfWay = n / 2, which equals the step distance directly across a circle of size n (assuming an even n).
-Populate Circle Values (0 to n - 1)Loops i from 0 up to n - 1 and pushes each integer into numArray.
-Find the Opposite NumberIf firstNumber < halfWay, it sits in the first half of the circle, so moving across requires adding halfWay (numArray[firstNumber + halfWay]).
-Otherwise (firstNumber >= halfWay), it sits in the second half, so moving across requires subtracting halfWay (numArray[firstNumber - halfWay]).
-Example TraceInput (n, firstNumber)halfWayBranch TakenIndex CalculationReturned Value(10, 2)52 < 5 (true)numArray[2 + 5] → numArray[7]7(10, 7)57 < 5 (false)numArray[7 - 5] → numArray[2]2
+⚙️ Implementation Details
+
+📌 Parametersn (Number): Total count of equally spaced integers on the circle (0 through n - 1).firstNumber (Number): Starting integer on the circle whose radially opposite value is found (e.g., 2, 7).
+
+🔍 Step-by-Step LogicInitialize Output Array: Create an empty array numArray to store the circle elements.Compute Halfway Offset: Calculate halfWay = n / 2 to find the step distance directly across a circle of n elements (assuming an even n).
+
+Populate Circle Values: Loop i from 0 up to n - 1 and push each value into numArray.Check First Half: If firstNumber is less than halfWay, return numArray[firstNumber + halfWay] to step forward across the circle.
+
+Check Second Half: Otherwise (firstNumber is greater than or equal to halfWay), return numArray[firstNumber - halfWay] to step backward across the circle.
+
+📊 Example TraceInput (n, firstNumber)halfWayBranch TakenIndex CalculationReturned Value(10, 2)52 is less than 5 (true)numArray[2 + 5] → numArray[7]7(10, 7)57 is less than 5 (false)numArray[7 - 5] → numArray[2]2
 ---
