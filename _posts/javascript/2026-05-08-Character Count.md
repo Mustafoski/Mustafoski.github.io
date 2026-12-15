@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Circle of Numbers"
+title: "Character Count"
 comments: true
 share: true
 modified:
@@ -16,7 +16,7 @@ modified: 2026-04-18T15:39:55-04:00
 
 
 
-# Circle of Numbers
+# Character Count
 
 
 
