@@ -1,84 +1,64 @@
 ---
 layout: post
-title: "Introduction"
+title: "Introduction to Python"
 comments: true
 share: true
-modified:
-categories: javascript
-excerpt:
-tags: []
+categories: [python]
+excerpt: "An introductory overview of programming, how Python executes code, why Python matters, and what this series covers."
+tags: [python, fundamentals, beginners]
 image:
   feature:
-date: 2017-03-01T15:39:55-04:00
-modified: 2017-03-01T15:39:55-04:00
+date: 2026-12-25T18:00:00+01:00
+modified: 2026-12-25T18:00:00+01:00
 ---
-
-
 
 ## Programming in General
 
-What is a program? Well it is piece of text you write in your editor as a programmer and directing to a functionality of what you what to become, direct, and provide.
+What is a program? It is a piece of text you write in an editor as a programmer to direct functionality—telling the computer what to compute, manage, and provide.
 
-> The computer programmer is a creator of universes for which he [she] alone is responsible. Universes of virtually unlimited complexity can be created in the form of computer programs. 
-—Joseph Weizenbaum, Computer Power and Human Reason
+> "The computer programmer is a creator of universes for which he [she] alone is responsible. Universes of virtually unlimited complexity can be created in the form of computer programs."  
+> — Joseph Weizenbaum, *Computer Power and Human Reason*
 
-That piece of text/code that you write goes to several steps which we will not discuss in this blog and it becomes a data in the computer's memory.
+That source code goes through several steps behind the scenes before becoming data and instructions in the computer's memory.
 
-## JavaScript
+## Python
 
-One of the most used, popular and weird programming language.
+One of the most readable, versatile, and widely used programming languages in the world.
 
-The thought that I personally said it is weird it's not a problem it is an opportunity to learn this beautiful language and its features.
+Python prioritizes clarity and simplicity, making it a strong choice both for beginners learning core programming concepts and for experienced developers building production systems.
 
-JavaScript first of all is nothing related to *JAVA*, and yes some of the syntax is similar to C#, Java and other programming languages, but JavaScript is nothing like them.
+* **Dynamic language:** Types are checked and resolved at runtime rather than declared ahead of time.
+* **Interpreted with bytecode compilation:** When you run a `.py` file, CPython compiles your source code into bytecode and executes it on the Python Virtual Machine (PVM).
+* **Batteries included:** Python ships with a large standard library covering files, math, dates, networking, JSON, and more.
 
-JavaScript is Dynamic Language: Which basically means that it executes at runtime
+Before running a script, the interpreter parses your source text into an **AST** (Abstract Syntax Tree), compiles it to bytecode, and executes those instructions step by step.
 
-JavaScript is Compiled Language: It is not the same as the compilation like in C or Java but JavaScript Engine performs many of the same steps.
+So how do you learn it well? As *Doctor Strange* puts it:
 
-Like in most compiled languages a chunk of source code will go into several steps before executed.
-[Also known as compilation]
+> **Ancient One:** How did you get to reattach severed nerves and put a human spine back together bone by bone?  
+> **Dr. Strange:** Study and practice—years of it.
 
-The Compiler takes a chunk of code written by the programmer and break it down [Also known as tokenization],
-then parse the code into a ATS [Abstract Syntax Tree], and at the end go through the process of Code Generation and turning that ATS into executable code.
+Consistent practice—even with the simplest snippets—is what builds real fluency.
 
-We will not dig deep into Compiler and Engine but for the sake of understanding how the code written from a programmer works and which steps it takes this is how simply programing works. 
+## Why It Matters
 
-So how to learn this beautiful language?
+Python powers web backends, automation scripts, data analysis, and modern AI tools across major companies and platforms:
 
-In the words of the movie Dr. Strange
-
-Ancient One: How did get to reattach severed nerves and put a human spine back together bone by bone?
-Dr. Strange: Study and practice, years of it.
-
-Enough of the movie references, but that is true. In order to learn you need to practice even the simplest of code.
-
-## Why it is Important to learn
-
-Some of the most popular websites and web applications are using JavaScript
-1. Google
-2. Facebook
-3. YouTube
-4. Yahoo
-5. Amazon
-6. Wikipedia
-7. Twitter
-8. Bing
-9. eBay
-10. MSN
-11. Microsoft
-12. Linkedin
-13. Pinterest
-14. WordPress
-<https://en.wikipedia.org/wiki/Programming_languages_used_in_most_popular_websites>
-<https://qph.ec.quoracdn.net/main-qimg-9332f550abb788e7a49ce51a6219b4ba>
+* Google
+* YouTube
+* Instagram
+* Spotify
+* Netflix
+* Dropbox
+* Reddit
+* NASA
+* Pinterest
+* Uber
 
 ## Blog Overview
 
-This blog will take into consideration that you already have beginner knowledge of HTML and CSS (we will not go deep into that but for the sake of some tutorials it is good to know).
-
-There will be couple of sections which I believe to be fundamental for beginning then we will have some application to use all that we had covered since the application.
+This Python track assumes no prior Python experience. Early posts focus on core fundamentals—variables, data types, control flow, and functions—before moving into algorithmic interview problems and practical scripts.
 
 ## Final Note
 
-This Blog is called MEAN stack, named after its components MongoDB, Express.js, Angular.js, and Node.js bear in mind that all of this components have JavaScript syntax. So the more you understand JavaScript the easier will be to master the full stack named MEAN.
+Because Python reads almost like plain English, it lets you focus on **problem-solving** instead of fighting syntax. The stronger your fundamentals are here, the easier it becomes to branch into automation, data science, or backend development.
