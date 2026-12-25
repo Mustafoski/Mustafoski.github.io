@@ -1,10 +1,16 @@
+# Site navigation links
+
 - title: Home
   url: /
+
 - title: About
   url: /about/
+
 - title: Interview Problems
-  url: /problems/
+  url: /javascript/
+
 - title: Python
   url: /python/
+
 - title: Search
   url: /search/
